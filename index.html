@@ -3,10 +3,44 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style/style.css" />
+
     <title>Humber College</title>
   </head>
   <body>
-    <h1>Learning Git in First Class</h1>
-    <h2>Teacher: Midhun</h2>
+    <h1>Second Class</h1>
+    <h2>Working with Forms</h2>
+
+    <section class="section-contact">
+      <h2>Contact me</h2>
+
+      <!-- Forms -->
+      <form>
+        <!-- Name -->
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required />
+
+        <br /><br />
+
+        <!-- Email -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required />
+
+        <br /><br />
+
+        <!-- Message -->
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" required></textarea>
+
+        <br /><br />
+
+        <button class="button-submit" type="submit">Submit</button>
+      </form>
+    </section>
+
+    <section>
+      <h2>My College</h2>
+      <img src="images/college.jpeg" alt="Humber College campus" />
+    </section>
   </body>
 </html>
